@@ -66,35 +66,80 @@
 
 BigChange is an all-in-one field service and job management platform (CRM, job scheduling, live tracking, a mobile workforce app, job finance, and business intelligence) known as JobWatch. Its modern REST API - the BigChange DX API at https://api.bigchange.com - lets developers manage jobs, contacts and persons, quotes, invoices and purchase orders, stock, resources, users and vehicles, worksheets, and assets, plus subscribe to webhooks. Requests are authenticated with a Bearer JWT access token (obtained through BigChange's authentication proxy from a developer-portal API key) and scoped with a required Customer-Id header.
 
-**Areas:** Field Service · Job Management · Scheduling · Workforce Management · Fleet · CRM · Software-as-a-Service
+**Areas:** Field Service Management · Job Management · Scheduling · Workforce Management · Fleet Management · CRM · Software-as-a-Service
 
 ## BigChange on APIs.io
 
 Everything profiled for BigChange is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bigchange/](https://apis.io/providers/bigchange/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (33)
 
-- [BigChange Assets API](https://apis.io/apis/bigchange/bigchange-assets-api/) — The Assets API from BigChange — 1 operation(s) for assets.
 - [BigChange Contacts API](https://apis.io/apis/bigchange/bigchange-contacts-api/) — The Contacts API from BigChange — 2 operation(s) for contacts.
-- [BigChange Finance API](https://apis.io/apis/bigchange/bigchange-finance-api/) — The Finance API from BigChange — 3 operation(s) for finance.
 - [BigChange Jobs API](https://apis.io/apis/bigchange/bigchange-jobs-api/) — The Jobs API from BigChange — 5 operation(s) for jobs.
 - [BigChange Persons API](https://apis.io/apis/bigchange/bigchange-persons-api/) — The Persons API from BigChange — 1 operation(s) for persons.
-- [BigChange Reference Data API](https://apis.io/apis/bigchange/bigchange-reference-data-api/) — The Reference Data API from BigChange — 1 operation(s) for reference data.
 - [BigChange Resources API](https://apis.io/apis/bigchange/bigchange-resources-api/) — The Resources API from BigChange — 1 operation(s) for resources.
 - [BigChange Stock API](https://apis.io/apis/bigchange/bigchange-stock-api/) — The Stock API from BigChange — 1 operation(s) for stock.
 - [BigChange Users API](https://apis.io/apis/bigchange/bigchange-users-api/) — The Users API from BigChange — 1 operation(s) for users.
 - [BigChange Vehicles API](https://apis.io/apis/bigchange/bigchange-vehicles-api/) — The Vehicles API from BigChange — 1 operation(s) for vehicles.
-- [BigChange Webhooks API](https://apis.io/apis/bigchange/bigchange-webhooks-api/) — The Webhooks API from BigChange — 2 operation(s) for webhooks.
+- [BigChange Absences API](https://apis.io/apis/bigchange/bigchange-absences-api/) — The Absences API from BigChange — 3 operation(s) for absences.
+- [BigChange Attachments API](https://apis.io/apis/bigchange/bigchange-attachments-api/) — The Attachments API from BigChange — 2 operation(s) for attachments.
+- [BigChange Custom Fields API](https://apis.io/apis/bigchange/bigchange-custom-fields-api/) — The Custom Fields API from BigChange — 2 operation(s) for custom fields.
+- [BigChange Customers API](https://apis.io/apis/bigchange/bigchange-customers-api/) — The Customers API from BigChange — 1 operation(s) for customers.
+- [BigChange Invoices API](https://apis.io/apis/bigchange/bigchange-invoices-api/) — The Invoices API from BigChange — 12 operation(s) for invoices.
+- [BigChange Job Groups API](https://apis.io/apis/bigchange/bigchange-jobgroups-api/) — The JobGroups API from BigChange — 13 operation(s) for jobgroups.
+- [BigChange Job Recurrences API](https://apis.io/apis/bigchange/bigchange-jobrecurrences-api/) — The JobRecurrences API from BigChange — 2 operation(s) for jobrecurrences.
+- [BigChange Job Types API](https://apis.io/apis/bigchange/bigchange-jobtypes-api/) — The JobTypes API from BigChange — 2 operation(s) for jobtypes.
+- [BigChange Messages API](https://apis.io/apis/bigchange/bigchange-messages-api/) — The Messages API from BigChange — 1 operation(s) for messages.
+- [BigChange Notes API](https://apis.io/apis/bigchange/bigchange-notes-api/) — The Notes API from BigChange — 8 operation(s) for notes.
+- [BigChange Note Types API](https://apis.io/apis/bigchange/bigchange-notetypes-api/) — The NoteTypes API from BigChange — 2 operation(s) for notetypes.
+- [BigChange Prices API](https://apis.io/apis/bigchange/bigchange-prices-api/) — The Prices API from BigChange — 1 operation(s) for prices.
+- [BigChange Quotes API](https://apis.io/apis/bigchange/bigchange-quotes-api/) — The Quotes API from BigChange — 10 operation(s) for quotes.
+- [BigChange Routes API](https://apis.io/apis/bigchange/bigchange-routes-api/) — The Routes API from BigChange — 1 operation(s) for routes.
+- [BigChange Sales Opportunities API](https://apis.io/apis/bigchange/bigchange-salesopportunities-api/) — The SalesOpportunities API from BigChange — 11 operation(s) for salesopportunities.
+- [BigChange Timesheets API](https://apis.io/apis/bigchange/bigchange-timesheets-api/) — The Timesheets API from BigChange — 2 operation(s) for timesheets.
+- [BigChange Worksheet Groups API](https://apis.io/apis/bigchange/bigchange-worksheetgroups-api/) — The WorksheetGroups API from BigChange — 2 operation(s) for worksheetgroups.
+- [BigChange Worksheets API](https://apis.io/apis/bigchange/bigchange-worksheets-api/) — The Worksheets API from BigChange — 6 operation(s) for worksheets.
+- [BigChange Contact Note API](https://apis.io/apis/bigchange/bigchange-contactnote-api/) — The ContactNote API from BigChange — 1 operation(s) for contactnote.
+- [BigChange Vehicle Checks API](https://apis.io/apis/bigchange/bigchange-vehicle-checks-api/) — The Vehicle Checks API from BigChange — 1 operation(s) for vehicle checks.
+- [BigChange Vehicle Groups API](https://apis.io/apis/bigchange/bigchange-vehiclegroups-api/) — The VehicleGroups API from BigChange — 2 operation(s) for vehiclegroups.
+- [BigChange Worksheet Answer API](https://apis.io/apis/bigchange/bigchange-worksheetanswer-api/) — The WorksheetAnswer API from BigChange — 1 operation(s) for worksheetanswer.
+- [BigChange Contact Groups API](https://apis.io/apis/bigchange/bigchange-contact-groups-api/) — The Contact Groups API from BigChange — 2 operation(s) for contact groups.
+- [BigChange Purchase Orders API](https://apis.io/apis/bigchange/bigchange-purchase-orders-api/) — The Purchase Orders API from BigChange — 13 operation(s) for purchase orders.
+- [BigChange Reference Data API](https://apis.io/apis/bigchange/bigchange-reference-data-api/) — The Reference Data API from BigChange — 8 operation(s) for reference data.
+- [BigChange Resource Groups API](https://apis.io/apis/bigchange/bigchange-resource-groups-api/) — The Resource Groups API from BigChange — 2 operation(s) for resource groups.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Bigchange Webhooks](https://apis.io/asyncapis/bigchange/bigchange-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Bigchange Agentic Access](https://apis.io/agentic-access/bigchange/bigchange-agentic-access/)
+- [BigChange Agentic Access](https://apis.io/agentic-access/bigchange/bigchange-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ReadJobGroupModel](https://apis.io/schemas/bigchange/bigchange-read-job-group-model/)
+- [ReadJobModel](https://apis.io/schemas/bigchange/bigchange-read-job-model/)
+- [UpdateJobGroupModel](https://apis.io/schemas/bigchange/bigchange-update-job-group-model/)
+- [UpdateJobModel](https://apis.io/schemas/bigchange/bigchange-update-job-model/)
+- [UpdateStockItemModel](https://apis.io/schemas/bigchange/bigchange-update-stock-item-model/)
+- [UpdateVehicleModel](https://apis.io/schemas/bigchange/bigchange-update-vehicle-model/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Bigchange Context](https://apis.io/jsonld/bigchange/bigchange-context/)
 
 #### Collections (12)
 
@@ -113,36 +158,38 @@ Postman and Open Collection request collections.
 - [BigChange DX REST Assets Vehicles API](https://apis.io/collections/bigchange/open-bigchange-vehicles-api/)
 - [BigChange DX REST Assets Webhooks API](https://apis.io/collections/bigchange/open-bigchange-webhooks-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [BigChange — openapi linting rules](https://apis.io/rules/bigchange/bigchange-openapi-linting-spectral-rules/)
+- [BigChange API Rules](https://apis.io/rules/bigchange/bigchange-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Bigchange Authentication](https://apis.io/security/bigchange/bigchange-authentication/)
-- [Bigchange Domain Security](https://apis.io/security/bigchange/bigchange-domain-security/)
+- [BigChange Authentication](https://apis.io/security/bigchange/bigchange-authentication/)
+- [BigChange Domain Security](https://apis.io/security/bigchange/bigchange-domain-security/)
+- [BigChange Trust Center](https://apis.io/security/bigchange/bigchange-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Bigchange Plans Pricing](https://apis.io/plans/bigchange/bigchange-plans-pricing/)
+- [BigChange Plans Pricing](https://apis.io/plans/bigchange/bigchange-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Bigchange Rate Limits](https://apis.io/rate-limits/bigchange/bigchange-rate-limits/)
+- [BigChange Rate Limits](https://apis.io/rate-limits/bigchange/bigchange-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Bigchange Finops](https://apis.io/finops/bigchange/bigchange-finops/)
+- [BigChange Finops](https://apis.io/finops/bigchange/bigchange-finops/)
 
 ## Where to find this API
 
@@ -150,11 +197,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.bigchange.com)
 - [Documentation](https://developers.bigchange.com/docs/rest/api-reference)
+- [Getting started](https://developers.bigchange.com/docs/daas/quick-start)
+- [Pricing](https://www.bigchange.com/pricing)
+- [Support](https://help.bigchange.com/)
 - [Blog](https://www.bigchange.com/blog/)
+- [Compliance](https://www.bigchange.com/compliance)
+- [Terms of service](https://www.bigchange.com/legal/terms-of-use)
+- [Privacy policy](https://www.bigchange.com/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 26.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 26.6** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -165,7 +218,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 15.5 |
 | Access clarity | 7.9 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 19.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -188,6 +241,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
