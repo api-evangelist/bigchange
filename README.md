@@ -103,10 +103,10 @@ Everything profiled for BigChange is published on APIs.io rather than in this re
 - [BigChange Vehicle Checks API](https://apis.io/apis/bigchange/bigchange-vehicle-checks-api/) — The Vehicle Checks API from BigChange — 1 operation(s) for vehicle checks.
 - [BigChange Vehicle Groups API](https://apis.io/apis/bigchange/bigchange-vehiclegroups-api/) — The VehicleGroups API from BigChange — 2 operation(s) for vehiclegroups.
 - [BigChange Worksheet Answer API](https://apis.io/apis/bigchange/bigchange-worksheetanswer-api/) — The WorksheetAnswer API from BigChange — 1 operation(s) for worksheetanswer.
-- [BigChange Contact Groups API](https://apis.io/apis/bigchange/bigchange-contact-groups-api/) — The Contact Groups API from BigChange — 2 operation(s) for contact groups.
-- [BigChange Purchase Orders API](https://apis.io/apis/bigchange/bigchange-purchase-orders-api/) — The Purchase Orders API from BigChange — 13 operation(s) for purchase orders.
-- [BigChange Reference Data API](https://apis.io/apis/bigchange/bigchange-reference-data-api/) — The Reference Data API from BigChange — 8 operation(s) for reference data.
-- [BigChange Resource Groups API](https://apis.io/apis/bigchange/bigchange-resource-groups-api/) — The Resource Groups API from BigChange — 2 operation(s) for resource groups.
+- [BigChange Contact Groups API](https://apis.io/apis/bigchange/bigchange-contact-groups-api/) — The Contact Groups API from BigChange, for contact groups.
+- [BigChange Purchase Orders API](https://apis.io/apis/bigchange/bigchange-purchase-orders-api/) — The Purchase Orders API from BigChange, for purchase orders.
+- [BigChange Reference Data API](https://apis.io/apis/bigchange/bigchange-reference-data-api/) — The Reference Data API from BigChange, for reference data.
+- [BigChange Resource Groups API](https://apis.io/apis/bigchange/bigchange-resource-groups-api/) — The Resource Groups API from BigChange, for resource groups.
 
 ### Published properties
 
@@ -124,16 +124,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [BigChange Agentic Access](https://apis.io/agentic-access/bigchange/bigchange-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (29)
 
 The data models the API reads and writes.
 
+- [CreateContactGroupModel](https://apis.io/schemas/bigchange/bigchange-create-contact-group-model/)
+- [CreatePurchaseOrderLineItemModel](https://apis.io/schemas/bigchange/bigchange-create-purchase-order-line-item-model/)
+- [CreatePurchaseOrderModel](https://apis.io/schemas/bigchange/bigchange-create-purchase-order-model/)
+- [CreateVehicleGroupModel](https://apis.io/schemas/bigchange/bigchange-create-vehicle-group-model/)
+- [ExtendedVehicleCheckModel](https://apis.io/schemas/bigchange/bigchange-extended-vehicle-check-model/)
+- [PagedResponseReadAttachmentModel](https://apis.io/schemas/bigchange/bigchange-paged-response-read-attachment-model/)
+- [PagedResponseReadContactGroupModel](https://apis.io/schemas/bigchange/bigchange-paged-response-read-contact-group-model/)
+- [PagedResponseReadDepartmentCodeModel](https://apis.io/schemas/bigchange/bigchange-paged-response-read-department-code-model/)
+- [PagedResponseReadNominalCodeModel](https://apis.io/schemas/bigchange/bigchange-paged-response-read-nominal-code-model/)
+- [PagedResponseReadResourceGroupModel](https://apis.io/schemas/bigchange/bigchange-paged-response-read-resource-group-model/)
+- [PagedResponseReadVatCodeModel](https://apis.io/schemas/bigchange/bigchange-paged-response-read-vat-code-model/)
+- [PagedResponseReadVehicleGroupModel](https://apis.io/schemas/bigchange/bigchange-paged-response-read-vehicle-group-model/)
+- [PostResponseInt64](https://apis.io/schemas/bigchange/bigchange-post-response-int64/)
+- [ReadContactGroupModel](https://apis.io/schemas/bigchange/bigchange-read-contact-group-model/)
+- [ReadDepartmentCodeModel](https://apis.io/schemas/bigchange/bigchange-read-department-code-model/)
 - [ReadJobGroupModel](https://apis.io/schemas/bigchange/bigchange-read-job-group-model/)
 - [ReadJobModel](https://apis.io/schemas/bigchange/bigchange-read-job-model/)
+- [ReadPurchaseOrderLineItemModel](https://apis.io/schemas/bigchange/bigchange-read-purchase-order-line-item-model/)
+- [ReadPurchaseOrderModel](https://apis.io/schemas/bigchange/bigchange-read-purchase-order-model/)
+- [ReadResourceGroupModel](https://apis.io/schemas/bigchange/bigchange-read-resource-group-model/)
+- [ReadVatCodeModel](https://apis.io/schemas/bigchange/bigchange-read-vat-code-model/)
+- [UpdateContactGroupModel](https://apis.io/schemas/bigchange/bigchange-update-contact-group-model/)
 - [UpdateJobGroupModel](https://apis.io/schemas/bigchange/bigchange-update-job-group-model/)
 - [UpdateJobModel](https://apis.io/schemas/bigchange/bigchange-update-job-model/)
-- [UpdateStockItemModel](https://apis.io/schemas/bigchange/bigchange-update-stock-item-model/)
-- [UpdateVehicleModel](https://apis.io/schemas/bigchange/bigchange-update-vehicle-model/)
+- [UpdatePurchaseOrderLineItemModel](https://apis.io/schemas/bigchange/bigchange-update-purchase-order-line-item-model/)
+- …and 4 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -207,29 +227,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 26.6** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 30.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 40.1 |
+| Contract quality | 61.7 |
 | Contract governance | 45.5 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 15.5 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 19.0** — agent-aware
+**Agent readiness 35.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | verified |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -241,10 +261,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | — |
+| Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bigchange/](https://apis.io/providers/bigchange/).
 
